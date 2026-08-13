@@ -1,0 +1,470 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "close": "Close",
+    "edit": "Edit",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "back": "Back",
+    "add": "Add",
+    "select": "Select",
+    "remove": "Remove",
+    "yes": "Yes",
+    "no": "No",
+    "options": "Options",
+    "retry": "Retry",
+    "none": "None"
+  },
+  "alerts": {
+    "bookAlreadyExistsTitle": "Book Already Exists",
+    "bookAlreadyExistsMsg": "You already have \"{{title}}\" in your library. Do you still want to add another copy?",
+    "quickAddAnyway": "Quick Add Anyway",
+    "addAnyway": "Add Anyway",
+    "validationError": "Validation Error",
+    "titleRequired": "Book title is required.",
+    "failedToSaveBook": "Failed to save book.",
+    "failedToQuickAdd": "Failed to quick add book.",
+    "bookAddedSuccess": "Book added to your library!",
+    "deleteLocationTitle": "Delete Location",
+    "deleteLocationMsg": "Are you sure you want to delete \"{{name}}\"?",
+    "deleteQuoteTitle": "Delete Quote",
+    "deleteQuoteMsg": "Are you sure you want to delete this quote?",
+    "quoteEmpty": "Quote text cannot be empty.",
+    "pageNumberError": "Page numbers must be non-negative.",
+    "pageExceedError": "Current page cannot exceed total pages."
+  },
+  "settings": {
+    "title": "Settings & Tools",
+    "themeAppearance": "Theme Appearance",
+    "language": "Language",
+    "libraryAndHabits": "Library & Reading Habits",
+    "databaseDiagnostics": "Database Diagnostics",
+    "light": "Light",
+    "dark": "Dark",
+    "oled": "OLED",
+    "manageLocations": "\ud83d\udccd Manage Physical Locations & Shelves",
+    "readingChallenge": "\ud83c\udfc6 Annual Reading Challenge Goal",
+    "reprojectEvents": "\u2699\ufe0f Re-project Event Log (Rebuild Read DB)",
+    "reprojectConfirmTitle": "Re-project Event Log",
+    "reprojectConfirmDesc": "This will wipe and rebuild the read database models directly from the event log store. Continue?",
+    "reprojectSuccess": "Event log successfully re-projected.",
+    "reprojectError": "Failed to re-project event log."
+  },
+  "home": {
+    "title": "Bukz",
+    "smartInventory": "Your Smart Inventory",
+    "searchPlaceholder": "Search by title, author...",
+    "addFilter": "Add Filter",
+    "clearAll": "Clear All",
+    "contacts": "Contacts",
+    "filterAll": "All",
+    "filterAvailable": "Available",
+    "filterLent": "Lent",
+    "unread": "Unread",
+    "noBooksFound": "No Books Found",
+    "noBooksSub": "Your personal library is empty or no books match your filter.",
+    "totalBooks": "Total Books",
+    "lentOut": "Lent Out",
+    "readThisYear": "Read This Year",
+    "startReading": "Start Reading",
+    "finishReading": "Finish Reading",
+    "addFirstBook": "Add your first book",
+    "addBook": "Add Book",
+    "scanBarcode": "Scan Barcode",
+    "manualEntry": "Manual Entry"
+  },
+  "filters": {
+    "minimumRating": "Minimum Stars",
+    "maximumRating": "Maximum Stars",
+    "anyMin": "Any Min",
+    "minimum": "Minimum",
+    "maximum": "Maximum"
+  },
+  "origin": {
+    "purchased": "Purchased",
+    "gift": "Gift",
+    "other": "Other"
+  },
+  "bookDetail": {
+    "status": "Status",
+    "available": "AVAILABLE",
+    "lent": "LENT",
+    "borrowedBy": "Borrowed by",
+    "borrowDate": "Borrowed on",
+    "dueDate": "Due date",
+    "returnBook": "Return Book",
+    "lendBook": "Lend Book",
+    "confirmReturn": "When was this book returned?",
+    "returnSuccess": "Book returned successfully.",
+    "lendSuccess": "Book lent successfully.",
+    "rating": "Rating",
+    "yourRating": "Your Rating",
+    "notRated": "Not rated",
+    "readingStatus": "Reading Status",
+    "wantToRead": "Want to Read",
+    "unread": "Unread",
+    "reading": "Reading",
+    "finished": "Finished",
+    "startDate": "Started reading",
+    "finishDate": "Finished reading",
+    "readingProgress": "Reading Progress",
+    "pages": "pages",
+    "page": "page",
+    "notes": "Personal Notes",
+    "notesPlaceholder": "Add your notes or thoughts about this book...",
+    "quotes": "Quotes & Highlights",
+    "addQuote": "+ Add Quote",
+    "physicalLocation": "Physical Location",
+    "editLocation": "Set Location",
+    "tags": "Tags & Genres",
+    "manageTags": "Manage Tags",
+    "editTags": "Edit Tags",
+    "editOrigin": "Edit Origin",
+    "deleteBook": "Delete Book",
+    "deleteBookConfirm": "Are you sure you want to delete this book from your library?",
+    "noCover": "No Cover Image",
+    "noTags": "No tags assigned. Tap Edit Tags to add tags or genres.",
+    "noLanguage": "No language set. Tap Edit to set the book language.",
+    "noOrigin": "No origin specified. Tap Edit Origin to track how you got this book.",
+    "noLocation": "No location assigned. Tap Select Location to specify bookshelf / room.",
+    "noNotes": "No notes added yet. Tap Edit to record your thoughts, summary, or quotes.",
+    "currentlyLentTo": "Currently Lent To",
+    "noQuotes": "No quotes added yet."
+  },
+  "scanner": {
+    "title": "Scan ISBN Barcode",
+    "subtitle": "Point camera at the ISBN barcode on the back of the book",
+    "scanPrompt": "Align barcode within frame",
+    "flashOn": "Flash On",
+    "flashOff": "Flash Off",
+    "manualIsbn": "Enter ISBN Manually",
+    "enterIsbn": "Enter ISBN (10 or 13 digits)",
+    "searchIsbn": "Lookup ISBN",
+    "searching": "Searching book details...",
+    "invalidIsbn": "Invalid ISBN format",
+    "cameraPermissionRequired": "Camera permission is required to scan barcodes.",
+    "settings": "Scanner Settings",
+    "audioBeep": "Audio Beep on Scan",
+    "hapticFeedback": "Haptic Vibration",
+    "autoTorch": "Auto Flashlight",
+    "scanCooldown": "Scan Cooldown"
+  },
+  "manualAdd": {
+    "title": "Add Book Details",
+    "editTitle": "Edit Book Details",
+    "subtitle": "Please adjust any fields before saving to your library.",
+    "instruction": "Enter the details of the book below. If you don't have an ISBN, one will be generated automatically.",
+    "bookTitle": "Book Title",
+    "author": "Author(s)",
+    "isbn": "ISBN",
+    "coverUrl": "Cover Image URL",
+    "customCover": "Custom Cover Photo",
+    "gallery": "Gallery",
+    "takePhoto": "Take Photo",
+    "changeCover": "Change Cover",
+    "removeCover": "Remove Cover",
+    "enterImageUrl": "Enter Image URL",
+    "addByUrl": "Add via URL",
+    "invalidImageUrl": "Invalid or unreachable image URL. Please enter a direct link to a JPG, PNG, or WebP image.",
+    "verifyingImage": "Verifying image...",
+    "imagePickerUnavailable": "Gallery and Camera features require a Native Development Build. Please use 'Add via URL' in Expo Go.",
+    "description": "Description",
+    "publisher": "Publisher",
+    "publishYear": "Publication Year",
+    "pageCount": "Page Count",
+    "saveBook": "Save to Library",
+    "updateBook": "Update Book",
+    "acquisitionOrigin": "Acquisition Origin",
+    "storeLocation": "Store Location",
+    "price": "Price",
+    "giftedBy": "Gifted By (Name)",
+    "purchaseDate": "Purchase Date",
+    "titlePlaceholder": "e.g., The Great Gatsby",
+    "authorPlaceholder": "e.g., F. Scott Fitzgerald",
+    "notesPlaceholder": "Key thoughts, quotes, or summary...",
+    "isbnPlaceholder": "e.g., 9780743273565"
+  },
+  "metadata": {
+    "selectMetadataTitle": "Multiple Matches Found",
+    "selectMetadataSub": "Select the edition that matches your physical book",
+    "resultsCount": "found",
+    "selectThisVersion": "Select This Edition",
+    "searchAgain": "Search Again"
+  },
+  "contacts": {
+    "title": "Contacts & Borrowers",
+    "searchPlaceholder": "Search by name...",
+    "noContactsFound": "No Contacts Found",
+    "addContact": "Add Contact",
+    "contactName": "Contact Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "borrowerHistory": "Borrowing History",
+    "activeLoans": "Active Loans",
+    "totalLoans": "Total Borrowed"
+  },
+  "readingGoals": {
+    "title": "Annual Reading Challenge",
+    "setAnnualGoal": "Set Annual Reading Goal",
+    "booksGoal": "books this year",
+    "progress": "Progress",
+    "remaining": "remaining",
+    "goalReached": "\ud83c\udf89 Challenge Completed!",
+    "saveGoal": "Save Goal"
+  },
+  "readingProgress": {
+    "updateProgress": "Update Reading Progress",
+    "pagesRead": "Pages Read",
+    "totalPages": "Total Pages",
+    "percentage": "Complete",
+    "saveProgress": "Save Progress"
+  },
+  "readingTimer": {
+    "title": "Reading Timer",
+    "startTimer": "Start Session",
+    "pauseTimer": "Pause",
+    "stopTimer": "End & Save Session",
+    "elapsed": "Elapsed Time",
+    "logSession": "Log Reading Session"
+  },
+  "locations": {
+    "title": "Physical Locations & Shelves",
+    "addLocation": "Add Location",
+    "locationName": "Room / Library",
+    "shelfName": "Shelf / Cabinet",
+    "deleteLocation": "Delete Location"
+  },
+  "lendReturn": {
+    "lendTitle": "Lend Book",
+    "lendSubtitle": "Specify who is borrowing this book and when.",
+    "returnTitle": "Return Book",
+    "returnSubtitle": "When was this book returned?",
+    "confirmLend": "Confirm Lending",
+    "confirmReturn": "Confirm Return"
+  },
+  "tags": {
+    "title": "Book Tags",
+    "addTag": "Add Tag",
+    "tagName": "Tag Name",
+    "selectTags": "Select Tags"
+  },
+  "queue": {
+    "title": "Request Queue",
+    "viewQueue": "View Request Queue",
+    "queue": "Queue",
+    "quickAdd": "Quick Add",
+    "bypassCache": "Bypass Cache",
+    "bypassApiCache": "Bypass API Cache",
+    "bypassCacheDesc": "Always fetch latest metadata",
+    "concurrentRequests": "Concurrent Requests",
+    "emptyQueue": "The queue is empty.",
+    "clearSuccesses": "Clear Successes",
+    "clearFailures": "Clear Failures",
+    "cancelAll": "Cancel All",
+    "clearAll": "Clear All",
+    "manual": "Manual",
+    "savedTitle": "Saved: {{title}}",
+    "invalidIsbn": "Invalid or unknown ISBN",
+    "networkError": "Network or fetch error",
+    "cancelledByUser": "Cancelled by user",
+    "manualIsbn": "Manual ISBN",
+    "enterIsbn": "Enter ISBN..."
+  },
+  "components": {
+    "AuthorSearchModal": {
+      "createNewAuthor": "Create new author:"
+    },
+    "BookOriginModal": {
+      "purchaseStore": "Purchase Store / Location",
+      "price": "Price",
+      "currency": "Currency",
+      "giftedBy": "Gifted By (Name)",
+      "occasion": "Occasion / Event (Optional)",
+      "acquisitionDate": "Acquisition Date (Optional)",
+      "saveOrigin": "Save Origin",
+      "orPickContact": "Or Pick from Contacts:",
+      "placeholderStore": "e.g. Amazon, Local Bookstore",
+      "placeholderPrice": "e.g. 14.99",
+      "placeholderCurrency": "USD",
+      "placeholderGifted": "e.g. Sarah",
+      "placeholderOccasion": "e.g. Birthday, Christmas 2025",
+      "placeholderDate": "YYYY-MM-DD"
+    },
+    "BookQuotesSection": {
+      "scanText": "\u2728 Scan Text",
+      "photo": "\ud83d\udcf8 Photo",
+      "noQuotesYet": "No quotes added yet.",
+      "placeholderNotes": "Additional Notes...",
+      "placeholderLine": "Line #"
+    },
+    "ChangeCoverModal": {
+      "verify": "Verify",
+      "promise": "Promise",
+      "placeholderUrl": "https://example.com/cover.jpg"
+    },
+    "ContactModal": {
+      "sectionCategory": "Section / Category"
+    },
+    "ContactSearchModal": {
+      "createNewContact": "Create new contact:"
+    },
+    "DatePickerInput": {
+      "done": "Done",
+      "placeholderDate": "YYYY-MM-DD"
+    },
+    "DeleteConfirmationModal": {
+      "deleteText": "DELETE"
+    },
+    "LocationManagerModal": {
+      "saveLocation": "Save Location"
+    },
+    "OCRScannerModal": {
+      "ocrScanner": "OCR Scanner",
+      "extractingText": "Extracting Text...",
+      "takePhoto": "\ud83d\udcf7 Take Photo",
+      "chooseGallery": "\ud83d\uddbc\ufe0f Choose from Gallery",
+      "retake": "Retake",
+      "alertNoText": "No Text Found",
+      "alertOcrFailed": "OCR Failed"
+    },
+    "ReadingGoalsModal": {
+      "milestoneChallenges": "\ud83c\udfc5 Milestone Challenges",
+      "placeholderTarget": "e.g. 24"
+    },
+    "ReadingProgressModal": {
+      "placeholderCurrent": "e.g. 142",
+      "placeholderTotal": "e.g. 350"
+    },
+    "ReadingTimer": {
+      "startSession": "\u23f1\ufe0f Start Reading Session",
+      "stopLog": "Stop & Log",
+      "logSession": "Log Reading Session",
+      "saveSession": "Save Session",
+      "resume": "Resume",
+      "discard": "Discard",
+      "placeholderPages": "Pages read (optional)",
+      "placeholderNotes": "Session notes (optional)"
+    },
+    "ReadingTimerModal": {
+      "activeSession": "\u23f1\ufe0f Active Reading Session",
+      "startPage": "Start Page",
+      "endPage": "End Page",
+      "completeSave": "Complete & Save",
+      "discard": "Discard",
+      "alertValTitle": "Validation Error",
+      "alertValLess": "Ending page cannot be less than starting page.",
+      "alertValExceed": "Ending page cannot exceed total pages ({{total}}).",
+      "alertErrTitle": "Error",
+      "alertErrMsg": "Failed to save reading session progress.",
+      "pagesRead": "Pages Read: ",
+      "readingSpeed": "Reading Speed: ",
+      "speedUnit": " pgs/hr",
+      "pause": "Pause",
+      "resume": "Resume",
+      "startReading": "Start Reading"
+    },
+    "SettingsModal": {
+      "accentColor": "\ud83c\udfa8 Accent Color"
+    },
+    "TagPickerModal": {
+      "availableTags": "Available & Active Tags:",
+      "saveTags": "Save Tags"
+    }
+  },
+  "screens": {
+    "AuthorDetail": {
+      "placeholderAuthor": "e.g. Isaac Asimov"
+    },
+    "Authors": {
+      "placeholderAuthor": "e.g. Isaac Asimov"
+    },
+    "Badges": {
+      "noCustomGoals": "You haven't created any custom goals or badges yet. Create one to challenge yourself!",
+      "newCustomGoal": "New Custom Goal",
+      "booksRead": "Books Read",
+      "pagesRead": "Pages Read",
+      "create": "Create",
+      "placeholderName": "Badge Name (e.g. Century Club)",
+      "placeholderDesc": "Description",
+      "placeholderTarget": "Target Value (e.g. 100)",
+      "alertDeleteGoal": "Delete Goal"
+    },
+    "BookDetail": {
+      "bookNotFound": "Book not found.",
+      "dueDate": "\u23f0 Due Date (Optional Reminder)",
+      "placeholderDate": "YYYY-MM-DD",
+      "placeholderDueDate": "YYYY-MM-DD (Return Due Date)",
+      "placeholderCondition": "\ud83d\udcdd Condition note (e.g. Good, pristine, spine dent)",
+      "placeholderReturnCondition": "\ud83d\udcdd Condition upon return (e.g. Clean, undamaged)",
+      "placeholderIsbn": "ISBN"
+    },
+    "ContactCategories": {
+      "noCategories": "No categories found.",
+      "addCategory": "Add Category",
+      "categoryColor": "Category Color",
+      "placeholderName": "Category Name"
+    },
+    "ContactList": {
+      "manageCategories": "Manage Categories"
+    },
+    "Home": {
+      "bukz": "BUKZ",
+      "lend": "Lend",
+      "options": "Options",
+      "sortBy": "Sort By",
+      "noTags": "No tags created yet.",
+      "noLocations": "No physical locations created yet.",
+      "noLanguage": "No language data available yet.",
+      "placeholderIsbn": "e.g. 9780123456789"
+    },
+    "ManualAdd": {
+      "verify": "Verify",
+      "placeholderUrl": "https://example.com/cover.jpg",
+      "placeholderPages": "e.g. 350",
+      "placeholderStore": "e.g. Amazon",
+      "placeholderPrice": "14.99",
+      "placeholderGift": "e.g. Sarah"
+    },
+    "MetadataSelection": {
+      "noCoverPreview": "No Cover Preview",
+      "isbn": "ISBN",
+      "noAuthors": "No authors selected",
+      "addAuthor": "+ Add Author",
+      "placeholderStore": "e.g. Amazon",
+      "placeholderPrice": "14.99",
+      "placeholderGift": "e.g. Sarah",
+      "placeholderDate": "YYYY-MM-DD"
+    },
+    "RatingMetrics": {
+      "noMetrics": "No rating metrics defined. Create one to enable custom ratings!",
+      "addMetric": "Add Rating Metric",
+      "metricName": "Metric Name *",
+      "maxValue": "Max Value *",
+      "groupOpt": "Group (Optional)",
+      "placeholderName": "e.g. Plot, Characters, Pacing...",
+      "placeholderMax": "e.g. 5 or 10",
+      "placeholderGroup": "e.g. Technical",
+      "alertMetricInfo": "Metric Info"
+    },
+    "Scanner": {
+      "requestingPermission": "Requesting camera permission...",
+      "denied": "Camera Access Denied",
+      "grant": "Grant Permission"
+    },
+    "Statistics": {
+      "totalBooks": "Total Books",
+      "finished": "Finished",
+      "pagesRead7d": "Pages Read (Last 7 Days)",
+      "noData7d": "No reading data for the last 7 days.",
+      "noBooksThisYear": "No books finished this year yet."
+    },
+    "ToRead": {
+      "noCover": "No Cover"
+    }
+  }
+}

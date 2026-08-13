@@ -1,0 +1,83 @@
+appId: com.bukz.app
+---
+# 1. Clear state and launch the application
+- clearState
+- launchApp
+
+# 2. Verify Home Screen loads in its empty state
+- assertVisible: "BUKZ"
+- assertVisible: "empty-state"
+- assertVisible: "No Books Found"
+- assertVisible: "Your library is empty. Click the scan button to add your first book!"
+
+# 3. Navigate to the Scanner Screen
+- tapOn: "scan-button"
+
+# 4. Input ISBN manually (Clean Code - Robert C. Martin)
+- assertVisible: "manual-isbn-input"
+- tapOn: "manual-isbn-input"
+- inputText: "9780132350884"
+- tapOn: "manual-isbn-submit"
+
+# 5. Wait for Google Books API metadata query and transition to Metadata Screen
+- extendedWaitUntil:
+    visible:
+      id: "save-book-button"
+    timeout: 10000
+
+# 6. Verify pre-filled metadata values from Google Books API
+- assertVisible: "Clean Code"
+- assertVisible: "Robert C. Martin"
+
+# 7. Add book to inventory
+- tapOn: "save-book-button"
+
+# 8. Verify the book appears in the My Inventory list
+- assertVisible: "BUKZ"
+- assertVisible: "Clean Code"
+- assertVisible: "Robert C. Martin"
+- assertVisible: "AVAILABLE"
+
+# 9. Navigate to Book Details
+- tapOn: "Clean Code"
+
+# 10. Verify book status is AVAILABLE on detail screen
+- assertVisible: "Clean Code"
+- assertVisible: "9780132350884"
+- assertVisible: "AVAILABLE"
+- assertVisible: "lend-book-button"
+
+# 11. Lend the book to John Doe
+- tapOn: "lend-book-button"
+- assertVisible: "Specify who is borrowing this book from your library."
+- tapOn: "borrower-input"
+- inputText: "John Doe"
+- tapOn: "modal-confirm-button"
+
+# 12. Verify status changed to LENT and borrower info is displayed
+- assertVisible: "LENT"
+- assertVisible: "Currently Lent To"
+- assertVisible: "John Doe"
+- assertVisible: "return-book-button"
+
+# 13. Return the book (confirms Alert Dialog)
+- tapOn: "return-book-button"
+- tapOn: "Confirm"
+
+# 14. Verify status changed back to AVAILABLE
+- assertVisible: "AVAILABLE"
+- assertNotVisible: "Currently Lent To"
+- assertNotVisible: "John Doe"
+
+# 15. Go back to Home Screen
+- back
+
+# 16. Verify search functionality works
+- tapOn: "search-input"
+- inputText: "Clean"
+- assertVisible: "Clean Code"
+
+- tapOn: "search-input"
+- clearText
+- inputText: "NonExistentBookText"
+- assertVisible: "No Books Found"

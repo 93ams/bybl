@@ -1,17 +1,21 @@
 {
   "expo": {
-    "name": "frontend",
-    "slug": "frontend",
+    "name": "Bukz",
+    "slug": "bukz",
     "version": "1.0.0",
+    "jsEngine": "hermes",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "jsEngine": "jsc",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bukz.app"
     },
     "android": {
+      "package": "com.bukz.app",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0f172a",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +24,34 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to let you set custom book cover images.",
+          "cameraPermission": "The app needs access to your camera to let you take book cover photos."
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableCrossOriginIsolation": true
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "position": "relative",
+          "behavior": "overlay-swipe"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "0d0b04dd-6486-4170-9283-ee705cfc3033"
+      }
+    },
+    "owner": "stilaxz2328"
   }
 }

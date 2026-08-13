@@ -1,0 +1,59 @@
+AuthorSearchModal.tsx:64: Alert: Error
+BookOriginModal.tsx:74: Alert: Error
+BookOriginModal.tsx:114: placeholder=e.g. Amazon, Local Bookstore
+BookOriginModal.tsx:126: placeholder=e.g. 14.99
+BookOriginModal.tsx:136: placeholder=USD
+BookOriginModal.tsx:149: placeholder=e.g. Sarah
+BookOriginModal.tsx:183: placeholder=e.g. Birthday, Christmas 2025
+BookOriginModal.tsx:197: placeholder=YYYY-MM-DD
+BookQuotesSection.tsx:107: placeholder=Additional Notes...
+BookQuotesSection.tsx:133: placeholder=Line #
+ChangeCoverModal.tsx:208: placeholder=https://example.com/cover.jpg
+ContactModal.tsx:65: Alert: Error
+ContactSearchModal.tsx:52: Alert: Error
+DeleteConfirmationModal.tsx:58: placeholder=DELETE
+OCRScannerModal.tsx:60: Alert: No Text Found
+OCRScannerModal.tsx:64: Alert: OCR Failed
+ReadingGoalsModal.tsx:201: placeholder=e.g. 24
+ReadingProgressModal.tsx:88: placeholder=e.g. 142
+ReadingProgressModal.tsx:102: placeholder=e.g. 350
+ReadingTimer.tsx:156: placeholder=Pages read (optional)
+ReadingTimer.tsx:165: placeholder=Session notes (optional)
+ReadingTimerModal.tsx:103: Alert: Validation Error
+ReadingTimerModal.tsx:108: Alert: Validation Error
+ReadingTimerModal.tsx:137: Alert: Error
+TagPickerModal.tsx:63: Alert: Error
+AuthorDetailScreen.tsx:176: placeholder=e.g. Isaac Asimov
+AuthorsScreen.tsx:221: placeholder=e.g. Isaac Asimov
+BadgesScreen.tsx:75: Alert: Error
+BadgesScreen.tsx:95: Alert: Error
+BadgesScreen.tsx:100: Alert: Delete Goal
+BadgesScreen.tsx:167: placeholder=Badge Name (e.g. Century Club)
+BadgesScreen.tsx:175: placeholder=Description
+BadgesScreen.tsx:198: placeholder=Target Value (e.g. 100)
+BookDetailScreen.tsx:599: placeholder=YYYY-MM-DD
+BookDetailScreen.tsx:608: placeholder=YYYY-MM-DD
+BookDetailScreen.tsx:926: placeholder=YYYY-MM-DD
+BookDetailScreen.tsx:935: placeholder=YYYY-MM-DD (Return Due Date)
+BookDetailScreen.tsx:943: placeholder=📝 Condition note (e.g. Good, pristine, spine dent)
+BookDetailScreen.tsx:995: placeholder=YYYY-MM-DD
+BookDetailScreen.tsx:1003: placeholder=📝 Condition upon return (e.g. Clean, undamaged)
+BookDetailScreen.tsx:1071: placeholder=ISBN
+BookDetailScreen.tsx:1182: Alert: Error
+ContactCategoriesScreen.tsx:96: Alert: Error
+ContactCategoriesScreen.tsx:115: Alert: Error
+ContactCategoriesScreen.tsx:169: placeholder=Category Name
+HomeScreen.tsx:910: placeholder=e.g. 9780123456789
+ManualAddScreen.tsx:287: placeholder=https://example.com/cover.jpg
+ManualAddScreen.tsx:338: placeholder=e.g. 350
+ManualAddScreen.tsx:364: placeholder=e.g. Amazon
+ManualAddScreen.tsx:374: placeholder=14.99
+ManualAddScreen.tsx:387: placeholder=e.g. Sarah
+MetadataSelectionScreen.tsx:320: placeholder=e.g. Amazon
+MetadataSelectionScreen.tsx:330: placeholder=14.99
+MetadataSelectionScreen.tsx:343: placeholder=e.g. Sarah
+MetadataSelectionScreen.tsx:373: placeholder=YYYY-MM-DD
+RatingMetricsScreen.tsx:67: Alert: Metric Info
+RatingMetricsScreen.tsx:212: placeholder=e.g. Plot, Characters, Pacing...
+RatingMetricsScreen.tsx:224: placeholder=e.g. 5 or 10
+RatingMetricsScreen.tsx:235: placeholder=e.g. Technical

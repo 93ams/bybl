@@ -1,0 +1,92 @@
+AuthorSearchModal.tsx:115: Create new author:
+BookOriginModal.tsx:111: Purchase Store / Location
+BookOriginModal.tsx:122: Price
+BookOriginModal.tsx:133: Currency
+BookOriginModal.tsx:146: Gifted By (Name)
+BookOriginModal.tsx:157: Or Pick from Contacts:
+BookOriginModal.tsx:180: Occasion / Event (Optional)
+BookOriginModal.tsx:192: Acquisition Date (Optional)
+BookOriginModal.tsx:203: Cancel
+BookOriginModal.tsx:206: Save Origin
+BookQuotesSection.tsx:143: ✨ Scan Text
+BookQuotesSection.tsx:146: 📸 Photo
+BookQuotesSection.tsx:160: No quotes added yet.
+BookQuotesSection.tsx:182: Delete
+ChangeCoverModal.tsx:23: Promise
+ChangeCoverModal.tsx:224: Verify
+ContactModal.tsx:103: Section / Category
+ContactSearchModal.tsx:103: Create new contact:
+DatePickerInput.tsx:56: Done
+DeleteConfirmationModal.tsx:51: DELETE
+LocationManagerModal.tsx:148: Cancel
+LocationManagerModal.tsx:154: Save Location
+LocationManagerModal.tsx:195: Delete
+OCRScannerModal.tsx:81: OCR Scanner
+OCRScannerModal.tsx:94: Extracting Text...
+OCRScannerModal.tsx:110: 📷 Take Photo
+OCRScannerModal.tsx:113: 🖼️ Choose from Gallery
+OCRScannerModal.tsx:122: Retake
+ReadingGoalsModal.tsx:174: 🏅 Milestone Challenges
+ReadingTimer.tsx:137: ⏱️ Start Reading Session
+ReadingTimer.tsx:143: Stop & Log
+ReadingTimer.tsx:151: Log Reading Session
+ReadingTimer.tsx:174: Save Session
+ReadingTimer.tsx:177: Resume
+ReadingTimer.tsx:180: Discard
+ReadingTimerModal.tsx:160: ⏱️ Active Reading Session
+ReadingTimerModal.tsx:178: Start Page
+ReadingTimerModal.tsx:187: End Page
+ReadingTimerModal.tsx:220: Discard
+ReadingTimerModal.tsx:226: Complete & Save
+SettingsModal.tsx:89: 🎨 Accent Color
+TagPickerModal.tsx:89: Available & Active Tags:
+TagPickerModal.tsx:115: Cancel
+TagPickerModal.tsx:118: Save Tags
+RequestQueueContext.tsx:50: = 1 && parsed
+RequestQueueContext.tsx:66: 0 && processingCount
+BadgesScreen.tsx:148: You haven't created any custom goals or badges yet. Create one to challenge yourself!
+BadgesScreen.tsx:163: New Custom Goal
+BadgesScreen.tsx:186: Books Read
+BadgesScreen.tsx:192: Pages Read
+BadgesScreen.tsx:207: Cancel
+BadgesScreen.tsx:210: Create
+BookDetailScreen.tsx:393: Book not found.
+BookDetailScreen.tsx:656: 0 && book.currentPage !== undefined && book.currentPage
+BookDetailScreen.tsx:929: ⏰ Due Date (Optional Reminder)
+BookDetailScreen.tsx:1083: Cancel
+BookDetailScreen.tsx:1091: Save
+ContactCategoriesScreen.tsx:149: No categories found.
+ContactCategoriesScreen.tsx:156: Add Category
+ContactCategoriesScreen.tsx:176: Category Color
+ContactListScreen.tsx:178: Manage Categories
+HomeScreen.tsx:171: 0 || maxRatingFilter
+HomeScreen.tsx:172: = ? AND rating
+HomeScreen.tsx:488: BUKZ
+HomeScreen.tsx:686: Cancel
+HomeScreen.tsx:695: Lend
+HomeScreen.tsx:702: Delete
+HomeScreen.tsx:972: Options
+HomeScreen.tsx:981: Sort By
+HomeScreen.tsx:1231: No tags created yet.
+HomeScreen.tsx:1260: No physical locations created yet.
+HomeScreen.tsx:1290: No language data available yet.
+ManualAddScreen.tsx:287: Verify
+MetadataSelectionScreen.tsx:204: No Cover Preview
+MetadataSelectionScreen.tsx:208: ISBN
+MetadataSelectionScreen.tsx:245: No authors selected
+MetadataSelectionScreen.tsx:248: + Add Author
+RatingMetricsScreen.tsx:178: No rating metrics defined. Create one to enable custom ratings!
+RatingMetricsScreen.tsx:202: Add Rating Metric
+RatingMetricsScreen.tsx:209: Metric Name *
+RatingMetricsScreen.tsx:221: Max Value *
+RatingMetricsScreen.tsx:232: Group (Optional)
+ScannerScreen.tsx:154: Requesting camera permission...
+ScannerScreen.tsx:163: Camera Access Denied
+ScannerScreen.tsx:173: Grant Permission
+StatisticsScreen.tsx:68: = 0 && monthIndex
+StatisticsScreen.tsx:116: Total Books
+StatisticsScreen.tsx:120: Finished
+StatisticsScreen.tsx:124: Pages Read (Last 7 Days)
+StatisticsScreen.tsx:140: No reading data for the last 7 days.
+StatisticsScreen.tsx:163: No books finished this year yet.
+ToReadScreen.tsx:81: No Cover
